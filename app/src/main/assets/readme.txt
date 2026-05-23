@@ -1,0 +1,1 @@
+This folder will contain the TFLite model file for background removal.

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Needed for shareImage() which uses getCacheDir() -->
+    <cache-path name="my_cache" path="." />
+
+    <!-- Temporary camera capture files -->
+    <cache-path name="temp_images" path="temp_images/" />
+
+    <!-- Saved branded images in app-specific external storage -->
+    <external-files-path name="branded_images" path="ShilpaKala/BrandedPhotos/" />
+
+    <!-- App internal storage -->
+    <files-path name="internal_images" path="ShilpaKala/" />
+</paths>

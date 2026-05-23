@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">ಶಿಲ್ಪಕಲಾ</string>
+    <string name="add_background">ಹಿನ್ನೆಲೆ ಸೇರಿಸಿ</string>
+    <string name="app_tagline">ಪರಂಪರೆಯನ್ನು ಉಳಿಸುವುದು, ಆಧುನಿಕತೆಯನ್ನು ರೂಪಿಸುವುದು</string>
+    <string name="app_subtitle">ಅಧಿಕೃತ ಕೈಯಿಂದ ಮಾಡಿದ ಕಲೆಗಾಗಿ ನಿಮ್ಮ ವೇದಿಕೆ</string>
+    <string name="hint_product_name">ಉತ್ಪನ್ನದ ಹೆಸರು</string>
+    <string name="hint_wood_type">ಮರದ ವಿಧ</string>
+    <string name="hint_price">ಬೆಲೆ</string>
+    <string name="hint_artisan_name">ಕುಶಲಕರ್ಮಿಗಳ ಹೆಸರು</string>
+
+    <string name="welcome_artisan">ನಮಸ್ಕಾರ! ಸುಸ್ವಾಗತ, ಕುಶಲಕರ್ಮಿಗಳೇ</string>
+    <string name="welcome_desc">ಸ್ವಯಂಚಾಲಿತ ಬ್ರ್ಯಾಂಡಿಂಗ್‌ನೊಂದಿಗೆ ವೃತ್ತಿಪರ ಉತ್ಪನ್ನ ಫೋಟೋಗಳನ್ನು ರಚಿಸಿ. ನಿಮ್ಮ ಕಲೆಯನ್ನು ಜಗತ್ತಿಗೆ ಪ್ರದರ್ಶಿಸಿ!</string>
+    <string name="take_photo">ಉತ್ಪನ್ನದ ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
+    <string name="view_gallery">ನನ್ನ ಗ್ಯಾಲರಿ ವೀಕ್ಷಿಸಿ</string>
+    <string name="how_it_works">ಇದು ಹೇಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ</string>
+    <string name="footer_text">ಕರ್ನಾಟಕದ ಕುಶಲಕರ್ಮಿಗಳಿಗಾಗಿ ಪ್ರೀತಿಯಿಂದ ಮಾಡಲ್ಪಟ್ಟಿದೆ</string>
+
+    <string name="step1_title">ಉತ್ಪನ್ನದ ವಿವರಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ</string>
+    <string name="step1_desc">ನಿಮ್ಮ ಉತ್ಪನ್ನದ ಹೆಸರು, ಮರದ ಪ್ರಕಾರ, ಬೆಲೆ ಮತ್ತು ಕುಶಲಕರ್ಮಿಗಳ ಹೆಸರನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="step2_title">ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
+    <string name="step2_desc">ನಿಮ್ಮ ಉತ್ಪನ್ನವನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಸೆರೆಹಿಡಿಯಲು ಮಾರ್ಗದರ್ಶಿ ಕ್ಯಾಮೆರಾ ಚೌಕಟ್ಟನ್ನು ಬಳಸಿ</string>
+    <string name="step3_title">ಸ್ವಯಂ ಬ್ರ್ಯಾಂಡಿಂಗ್ ಅನ್ವಯಿಸಲಾಗಿದೆ</string>
+    <string name="step3_desc">"ಹ್ಯಾಂಡ್‌ಮೇಡ್ ಇನ್ ಕರ್ನಾಟಕ" ಲೇಬಲ್, ಬೆಲೆ ಟ್ಯಾಗ್ ಮತ್ತು ಪರಂಪರೆಯ ಗುರುತುಗಳನ್ನು ತಕ್ಷಣವೇ ಸೇರಿಸಲಾಗುತ್ತದೆ</string>
+    <string name="step4_title">ಉಳಿಸಿ ಮತ್ತು ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="step4_desc">ನಿಮ್ಮ ಗ್ಯಾಲರಿಗೆ ಉಳಿಸಿ ಮತ್ತು ನೇರವಾಗಿ WhatsApp, Facebook ಮತ್ತು ಹೆಚ್ಚಿನವುಗಳಿಗೆ ಹಂಚಿಕೊಳ್ಳಿ!</string>
+
+    <string name="change_language">English</string>
+
+    <!-- Branding Strings in Kannada -->
+    <string name="brand_handmade_title">ಕರ್ನಾಟಕದ ಕೈಮಗ್ಗದ ಉತ್ಪನ್ನ</string>
+    <string name="brand_heritage_subtitle">ಕರ್ನಾಟಕದ ಹೆಮ್ಮೆಯ ಕಲೆ  •  KARNATAKA ART</string>
+    <string name="brand_label_wood">ಮರ: %s</string>
+    <string name="brand_label_artisan">ಕುಶಲಕರ್ಮಿ: %s</string>
+    <string name="brand_label_price">ಬೆಲೆ</string>
+    <string name="brand_gi_tag">ಜಿಐ</string>
+    <string name="brand_tagged">ಟ್ಯಾಗ್ ಮಾಡಲಾಗಿದೆ</string>
+
+    <!-- Product Form strings -->
+    <string name="form_title">ಉತ್ಪನ್ನದ ವಿವರಗಳು</string>
+    <string name="form_step_header">ಹಂತ 1 (ಒಟ್ಟು 2 ಹಂತಗಳು)</string>
+    <string name="form_header_title">ನಿಮ್ಮ ಉತ್ಪನ್ನದ ಬಗ್ಗೆ ನಮಗೆ ತಿಳಿಸಿ</string>
+    <string name="form_header_subtitle">ಈ ವಿವರಗಳು ನಿಮ್ಮ ಉತ್ಪನ್ನದ ಫೋಟೋದಲ್ಲಿ ಬ್ರ್ಯಾಂಡಿಂಗ್ ಆಗಿ ಗೋಚರಿಸುತ್ತವೆ</string>
+    <string name="form_info_hint">ಈ ವಿವರಗಳನ್ನು ನಿಮ್ಮ ಫೋಟೋದಲ್ಲಿ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ವೃತ್ತಿಪರ ಬ್ರ್ಯಾಂಡಿಂಗ್ ಆಗಿ ಸೇರಿಸಲಾಗುತ್ತದೆ!</string>
+    <string name="btn_next_photo">ಮುಂದೆ: ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
+    <string name="error_required">ಅಗತ್ಯವಿದೆ</string>
+
+    <!-- Preview Activity strings -->
+    <string name="preview_title">ಉತ್ಪನ್ನದ ಮುನ್ನೋಟ</string>
+    <string name="btn_auto_enhance">ಆಟೋ ಎನ್‌ಹ್ಯಾನ್ಸ್</string>
+    <string name="btn_rotate">ತಿರುಗಿಸಿ</string>
+    <string name="btn_remove_bg">ಹಿನ್ನೆಲೆ ತೆಗೆದುಹಾಕಿ</string>
+    <string name="btn_show_original">ಮೂಲ ನೋಟ</string>
+    <string name="btn_add_bg">ಹಿನ್ನೆಲೆ ಸೇರಿಸಿ</string>
+    <string name="btn_save_gallery">ಗ್ಯಾಲರಿಗೆ ಉಳಿಸಿ</string>
+    <string name="btn_share_image">ಚಿತ್ರವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="btn_retake_photo">ಮತ್ತೆ ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
+    <string name="preview_details_header">ಉತ್ಪನ್ನದ ವಿವರಗಳು</string>
+    <string name="label_product">ಉತ್ಪನ್ನ</string>
+    <string name="label_wood">ಮರದ ವಿಧ</string>
+    <string name="label_artisan">ಕುಶಲಕರ್ಮಿ</string>
+    <string name="label_price">ಬೆಲೆ</string>
+    <string name="msg_saved">ಚಿತ್ರವನ್ನು ಉಳಿಸಲಾಗಿದೆ!</string>
+    <string name="msg_save_failed">ಉಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
+    <string name="msg_detection_failed">ಪತ್ತೆಹಚ್ಚುವಲ್ಲಿ ವಿಫಲವಾಗಿದೆ: %s</string>
+
+    <!-- Camera Activity strings -->
+    <string name="camera_title">ನಿಮ್ಮ ಉತ್ಪನ್ನವನ್ನು ಜೋಡಿಸಿ</string>
+    <string name="camera_guide_hint">ಚೌಕಟ್ಟಿನೊಳಗೆ ಉತ್ಪನ್ನವನ್ನು ಇರಿಸಿ</string>
+    <string name="camera_take_photo">ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
+    <string name="camera_back">ಹಿಂದಕ್ಕೆ</string>
+    <string name="camera_toggle_flash">ಫ್ಲ್ಯಾಶ್ ಬದಲಾಯಿಸಿ</string>
+    <string name="camera_flip">ಕ್ಯಾಮೆರಾ ತಿರುಗಿಸಿ</string>
+    <string name="camera_open_gallery">ಗ್ಯಾಲರಿ ತೆರೆಯಿರಿ</string>
+    <string name="camera_permission_required">ಕ್ಯಾಮೆರಾ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ</string>
+    <string name="camera_permission_desc">ಫೋಟೋ ತೆಗೆಯಲು ದಯವಿಟ್ಟು ಕ್ಯಾಮೆರಾ ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಿ</string>
+    <string name="camera_grant_permission">ಅನುಮತಿ ನೀಡಿ</string>
+    <string name="flash_on">ಫ್ಲ್ಯಾಶ್ ಆನ್</string>
+    <string name="flash_off">ಫ್ಲ್ಯಾಶ್ ಆಫ್</string>
+</resources>

@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">ShilpaKala</string>
+    <string name="add_background">Add Background</string>
+    <string name="app_tagline">Preserving Heritage, Crafting Modernity</string>
+    <string name="app_subtitle">Your platform for authentic handcrafted art</string>
+    <string name="hint_product_name">Product Name</string>
+    <string name="hint_wood_type">Wood Type</string>
+    <string name="hint_price">Price</string>
+    <string name="hint_artisan_name">Artisan Name</string>
+
+    <!-- MainActivity and general UI -->
+    <string name="welcome_artisan">Namaskara! Welcome, Artisan</string>
+    <string name="welcome_desc">Create professional product photos with automatic branding. Showcase your craft to the world!</string>
+    <string name="take_photo">Take Product Photo</string>
+    <string name="view_gallery">View My Gallery</string>
+    <string name="how_it_works">How It Works</string>
+    <string name="footer_text">Made with love for Karnataka Artisans</string>
+
+    <string name="step1_title">Fill Product Details</string>
+    <string name="step1_desc">Enter your product name, wood type, price and artisan name</string>
+    <string name="step2_title">Take a Photo</string>
+    <string name="step2_desc">Use the guided camera frame to capture your product clearly</string>
+    <string name="step3_title">Auto Branding Applied</string>
+    <string name="step3_desc">"Handmade in Karnataka" label, price tag &amp; heritage marks are added instantly</string>
+    <string name="step4_title">Save &amp; Share</string>
+    <string name="step4_desc">Save to your gallery and share directly to WhatsApp, Facebook and more!</string>
+
+    <string name="change_language">ಕನ್ನಡ</string>
+
+    <!-- Branding Strings -->
+    <string name="brand_handmade_title">HANDMADE IN KARNATAKA</string>
+    <string name="brand_heritage_subtitle">KARNATAKA HERITAGE CRAFT • ಕರ್ನಾಟಕ ಕಲೆ</string>
+    <string name="brand_label_wood">Wood: %s</string>
+    <string name="brand_label_artisan">Artisan: %s</string>
+    <string name="brand_label_price">PRICE</string>
+    <string name="brand_gi_tag">GI</string>
+    <string name="brand_tagged">TAGGED</string>
+
+    <!-- Product Form strings -->
+    <string name="form_title">Product Details</string>
+    <string name="form_step_header">Step 1 of 2</string>
+    <string name="form_header_title">Tell us about your product</string>
+    <string name="form_header_subtitle">These details will appear as branding on your product photo</string>
+    <string name="form_info_hint">These details will be automatically added as professional branding on your photo!</string>
+    <string name="btn_next_photo">Next: Take Photo</string>
+    <string name="error_required">Required</string>
+
+    <!-- Preview Activity strings -->
+    <string name="preview_title">Product Preview</string>
+    <string name="btn_auto_enhance">Auto Enhance</string>
+    <string name="btn_remove_bg">Remove BG</string>
+    <string name="btn_rotate">Rotate</string>
+    <string name="btn_show_original">Original View</string>
+    <string name="btn_add_bg">Add Background</string>
+    <string name="btn_save_gallery">Save to Gallery</string>
+    <string name="btn_share_image">Share Image</string>
+    <string name="btn_retake_photo">Retake Photo</string>
+    <string name="preview_details_header">Product Details</string>
+    <string name="label_product">Product</string>
+    <string name="label_wood">Wood Type</string>
+    <string name="label_artisan">Artisan</string>
+    <string name="label_price">Price</string>
+    <string name="msg_saved">Branded image saved!</string>
+    <string name="msg_save_failed">Save failed.</string>
+    <string name="msg_detection_failed">Detection Failed: %s</string>
+
+    <!-- Camera Activity strings -->
+    <string name="camera_title">Align Your Product</string>
+    <string name="camera_guide_hint">Place product inside the frame</string>
+    <string name="camera_take_photo">Take Photo</string>
+    <string name="camera_back">Back</string>
+    <string name="camera_toggle_flash">Toggle Flash</string>
+    <string name="camera_flip">Flip Camera</string>
+    <string name="camera_open_gallery">Open Gallery</string>
+    <string name="camera_permission_required">Camera Permission Required</string>
+    <string name="camera_permission_desc">Please allow camera access to take product photos</string>
+    <string name="camera_grant_permission">Grant Permission</string>
+    <string name="flash_on">Flash ON</string>
+    <string name="flash_off">Flash OFF</string>
+</resources>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors (inspired by Karnataka's rich heritage) -->
+    <color name="primary">#B5450B</color>           <!-- Deep Saffron/Terracotta -->
+    <color name="primary_dark">#8B3209</color>       <!-- Dark Terracotta -->
+    <color name="primary_light">#E8763A</color>      <!-- Light Orange -->
+    <color name="secondary">#2E7D32</color>          <!-- Forest Green (Karnataka's nature) -->
+    <color name="secondary_dark">#1B5E20</color>
+    <color name="secondary_light">#4CAF50</color>
+    <color name="accent">#FFC107</color>             <!-- Golden Yellow (heritage gold) -->
+    <color name="accent_dark">#FF8F00</color>
+
+    <!-- UI Colors -->
+    <color name="background">#FFF8F5</color>         <!-- Warm white background -->
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#FFF3EE</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_background">#1C1B1F</color>
+    <color name="on_surface">#1C1B1F</color>
+    <color name="on_surface_variant">#49454F</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1C1B1F</color>
+    <color name="text_secondary">#49454F</color>
+    <color name="text_hint">#79747E</color>
+    <color name="text_on_dark">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="success">#2E7D32</color>
+    <color name="error">#B00020</color>
+    <color name="warning">#FF6F00</color>
+    <color name="info">#0288D1</color>
+
+    <!-- Camera UI -->
+    <color name="camera_overlay">#80000000</color>   <!-- Semi-transparent black -->
+    <color name="camera_guide_border">#FFE082</color><!-- Golden guide frame -->
+    <color name="camera_guide_corner">#FFC107</color><!-- Corner accent -->
+    <color name="camera_button">#FFFFFF</color>
+
+    <!-- Card Colors -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_stroke">#E8D8D0</color>
+    <color name="divider">#E0D6D0</color>
+
+    <!-- Branding Overlay Colors for image watermark -->
+    <color name="brand_bg">#CC000000</color>         <!-- Dark semi-transparent -->
+    <color name="brand_text">#FFFFFF</color>
+    <color name="brand_accent">#FFC107</color>
+    <color name="brand_green">#4CAF50</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#B5450B</color>
+    <color name="gradient_end">#E8763A</color>
+
+    <!-- Shadow -->
+    <color name="shadow">#40000000</color>
+    <color name="ripple">#20B5450B</color>
+</resources>
