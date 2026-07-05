@@ -31,25 +31,6 @@
             android:textColor="@color/primary"
             android:layout_marginBottom="48dp"/>
 
-        <!-- Full Name Input -->
-        <com.google.android.material.textfield.TextInputLayout
-            android:id="@+id/tilName"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginBottom="16dp"
-            android:hint="Full Name"
-            android:textColorHint="@color/text_secondary"
-            app:hintTextColor="@color/primary"
-            app:boxStrokeColor="@color/primary"
-            style="@style/Widget.ShilpaKala.TextInputLayout">
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/etName"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:textColor="@color/text_primary"
-                android:inputType="textPersonName" />
-        </com.google.android.material.textfield.TextInputLayout>
-
         <!-- Phone Number Input -->
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/tilPhone"
@@ -102,6 +83,34 @@
             android:insetBottom="0dp"
             android:layout_marginTop="8dp"
             style="@style/Widget.ShilpaKala.Button" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBiometricLogin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BIOMETRIC LOGIN"
+            android:textColor="@color/primary"
+            android:textStyle="bold"
+            android:visibility="gone"
+            app:backgroundTint="@android:color/white"
+            app:strokeColor="@color/primary"
+            app:strokeWidth="2dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:layout_marginTop="16dp"
+            app:icon="@drawable/ic_fingerprint"
+            app:iconGravity="textStart"
+            app:iconTint="@color/primary"
+            style="@style/Widget.ShilpaKala.Button" />
+
+        <TextView
+            android:id="@+id/tvGoToSignup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Don't have an account? Sign Up"
+            android:textColor="@color/primary"
+            android:layout_marginTop="24dp"
+            android:padding="8dp"/>
 
     </LinearLayout>
 </ScrollView>
