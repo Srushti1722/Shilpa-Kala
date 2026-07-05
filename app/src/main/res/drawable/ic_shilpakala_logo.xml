@@ -1,0 +1,56 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/apk/res-auto"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background Circle -->
+    <path
+        android:pathData="M100,100m-90,0a90,90 0,1 1,180 0a90,90 0,1 1,-180 0"
+        android:fillColor="#B5450B"/>
+
+    <!-- Camera Lens / Frame Ring -->
+    <path
+        android:pathData="M100,100m-70,0a70,70 0,1 1,140 0a70,70 0,1 1,-140 0"
+        android:strokeWidth="6"
+        android:strokeColor="#FFC107"
+        android:fillColor="#00000000"/>
+
+    <!-- Stylized Chisel/Artisan Tool (Representing 'Shilpa') -->
+    <path
+        android:pathData="M85,60 L115,60 L110,130 L100,150 L90,130 Z"
+        android:fillColor="#FFC107"/>
+
+    <!-- Viewfinder Corners (Representing the AI/OCR tracking) -->
+    <path
+        android:pathData="M50,70 L50,50 L70,50"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M130,50 L150,50 L150,70"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M150,130 L150,150 L130,150"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M70,150 L50,150 L50,130"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"/>
+
+    <!-- Center 'Aperture' Dot -->
+    <path
+        android:pathData="M100,100m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0"
+        android:fillColor="#FFFFFF"/>
+
+</vector>
