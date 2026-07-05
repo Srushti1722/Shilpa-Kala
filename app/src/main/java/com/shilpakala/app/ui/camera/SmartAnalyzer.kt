@@ -13,7 +13,7 @@ import com.google.android.gms.tasks.Tasks
 
 /**
  * Combined AI Analyzer for high-speed Object and Text detection.
- * It passes RAW sensor coordinates and rotation to the UI for precise mapping.
+ * Returns coordinates normalized to the "upright" preview dimensions.
  */
 class SmartAnalyzer(
     private val listener: DetectionListener
@@ -38,18 +38,30 @@ class SmartAnalyzer(
         }
         val rotation = imageProxy.imageInfo.rotationDegrees
         
-        // ML Kit detects objects relative to the RAW sensor coordinates.
+        // ML Kit handles rotation internally. 
+        // Bounding boxes returned are relative to the "upright" image.
         val image = InputImage.fromMediaImage(mediaImage, rotation)
 
         val textTask = textRecognizer.process(image)
         val objectTask = objectDetector.process(image)
 
         Tasks.whenAllComplete(textTask, objectTask).addOnCompleteListener {
-            val textBlocks = textTask.result?.textBlocks?.map { it.boundingBox ?: Rect() } ?: emptyList()
-            val objectBlocks = objectTask.result?.map { it.boundingBox } ?: emptyList()
+            val textBlocks = if (textTask.isSuccessful) {
+                textTask.result?.textBlocks?.map { it.boundingBox ?: Rect() } ?: emptyList()
+            } else emptyList()
 
-            // Pass raw imageProxy dimensions (landscape) and rotation to the UI
-            listener.onDetectionUpdate(objectBlocks, textBlocks, imageProxy.width, imageProxy.height, rotation)
+            val objectBlocks = if (objectTask.isSuccessful) {
+                objectTask.result?.map { it.boundingBox } ?: emptyList()
+            } else emptyList()
+
+            // Swapping dimensions if the sensor is rotated (e.g., 90/270 degrees)
+            val isRotated = rotation == 90 || rotation == 270
+            val uprightW = if (isRotated) imageProxy.height else imageProxy.width
+            val uprightH = if (isRotated) imageProxy.width else imageProxy.height
+
+            // Dimensions are now upright, ready for direct scaling in UI.
+            // We pass 0 for rotation because ML Kit has already normalized coordinates to "upright" orientation.
+            listener.onDetectionUpdate(objectBlocks, textBlocks, uprightW, uprightH, 0)
             imageProxy.close()
         }
     }
